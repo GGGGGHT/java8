@@ -167,7 +167,7 @@
     <dependency>
       <groupId>org.jline</groupId>
       <artifactId>jline</artifactId>
-      <version>3.23.0</version>
+      <version>3.30.17</version>
     </dependency>
     <!-- https://mvnrepository.com/artifact/org.openjdk.jol/jol-core -->
     <dependency>
